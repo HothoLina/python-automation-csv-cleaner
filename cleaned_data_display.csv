@@ -1,0 +1,416 @@
+Order ID,Sale Date,Store Name,Product Name,Quantity,Unit Price (£),Payment Method,Customer Name
+ORD1000,2023-11-24,London Central,Washing Machine,2.0,199.99,Card,nan
+ORD1001,2023-02-22,Liverpool Branch,Bluetooth Speaker,1.0,99.99,Cash,Sarah Ahmed
+ORD1002,2023-04-30,Liverpool Branch,Headphones,,199.99,Card,Aisha Noor
+ORD1003,2023-05-23,Manchester Outlet,Bluetooth Speaker,3.0,349.5,Card,Sarah Ahmed
+ORD1004,05-05-2024,London Central,Smart TV,,99.99,Online,Emily Brown
+ORD1005,11-06-2023,London Central,Tablet,1.0,499.0,Cash,Aisha Noor
+ORD1006,05-31-2023,Liverpool Branch,Headphones,1.0,99.99,Card,Emily Brown
+ORD1007,10/02/2023,London Central,Bluetooth Speaker,3.0,499.0,Online,Sarah Ahmed
+ORD1008,07-09-2023,Manchester Outlet,Washing Machine,1.0,,Card,Aisha Noor
+ORD1009,09/01/2024,Manchester Outlet,Tablet,,349.5,Cash,Sarah Ahmed
+ORD1010,12-17-2023,London Central,Headphones,1.0,349.5,Card,Emily Brown
+ORD1011,03/02/2023,Liverpool Branch,Microwave,2.0,499.0,Card,nan
+ORD1012,23/08/2023,Birmingham Hub,Smartphone,2.0,,Cash,Emily Brown
+ORD1013,18 Jan 2024,Liverpool Branch,Bluetooth Speaker,3.0,199.99,Card,Aisha Noor
+ORD1014,2023-09-10,London Central,Smart TV,2.0,199.99,Card,Aisha Noor
+ORD1015,02 Feb 2023,Leeds Store,Game Console,,,Online,Aisha Noor
+ORD1016,2024-03-16,London Central,Smart TV,3.0,349.5,Cash,Emily Brown
+ORD1017,11/08/2023,Leeds Store,Laptop,3.0,,Card,Aisha Noor
+ORD1018,2024-04-12,London Central,Washing Machine,2.0,199.99,Online,Sarah Ahmed
+ORD1019,2023-10-04,Liverpool Branch,Microwave,,99.99,Cash,Emily Brown
+ORD1020,03-25-2024,Manchester Outlet,Laptop,2.0,,Cash,John Smith
+ORD1021,10 Jan 2024,London Central,Camera,2.0,199.99,Card,Aisha Noor
+ORD1022,03-26-2023,Liverpool Branch,Game Console,,199.99,Cash,nan
+ORD1023,20/12/2023,London Central,Washing Machine,,349.5,Card,Aisha Noor
+ORD1024,2023-08-20,Manchester Outlet,Headphones,1.0,349.5,Cash,Aisha Noor
+ORD1025,11/10/2023,Liverpool Branch,Headphones,1.0,99.99,Cash,Sarah Ahmed
+ORD1026,2023-02-04,Birmingham Hub,Smart TV,2.0,349.5,Card,Sarah Ahmed
+ORD1027,04/10/2023,London Central,Game Console,,199.99,Card,Mohamed Ali
+ORD1028,2023-04-08,London Central,Bluetooth Speaker,3.0,499.0,Card,Mohamed Ali
+ORD1029,2024-03-18,London Central,Smart TV,1.0,499.0,Online,John Smith
+ORD1030,08/05/2023,Manchester Outlet,Camera,,199.99,Card,Sarah Ahmed
+ORD1031,23 May 2023,Manchester Outlet,Smart TV,,,Cash,John Smith
+ORD1032,2023-11-30,London Central,Headphones,2.0,499.0,Card,Mohamed Ali
+ORD1033,20 Apr 2023,London Central,Smartphone,,99.99,Card,Emily Brown
+ORD1034,19 Apr 2024,Birmingham Hub,Bluetooth Speaker,,199.99,Card,Emily Brown
+ORD1035,2023-04-22,Liverpool Branch,Camera,1.0,349.5,Cash,John Smith
+ORD1036,27 Oct 2023,Liverpool Branch,Camera,2.0,99.99,Cash,John Smith
+ORD1037,11/03/2024,London Central,Game Console,1.0,199.99,Card,John Smith
+ORD1038,27/04/2024,Liverpool Branch,Game Console,1.0,,Cash,Mohamed Ali
+ORD1039,12-03-2023,Birmingham Hub,Headphones,3.0,199.99,Online,Mohamed Ali
+ORD1040,03-09-2023,Leeds Store,Microwave,1.0,99.99,Card,Aisha Noor
+ORD1041,2023-10-16,London Central,Camera,2.0,,Online,Sarah Ahmed
+ORD1042,04-22-2024,London Central,Headphones,3.0,349.5,Card,Mohamed Ali
+ORD1043,03-02-2024,Liverpool Branch,Camera,1.0,,Online,nan
+ORD1044,23/02/2023,Birmingham Hub,Smart TV,1.0,,Card,Emily Brown
+ORD1045,25/05/2023,London Central,Microwave,2.0,349.5,Cash,Mohamed Ali
+ORD1046,2023-05-09,London Central,Bluetooth Speaker,3.0,99.99,Cash,Emily Brown
+ORD1047,30/01/2024,London Central,Washing Machine,2.0,499.0,Cash,nan
+ORD1048,2023-08-07,London Central,Smart TV,2.0,,Cash,Emily Brown
+ORD1049,26/10/2023,Leeds Store,Smartphone,1.0,349.5,Online,John Smith
+ORD1050,04-05-2024,Manchester Outlet,Headphones,1.0,349.5,Cash,Mohamed Ali
+ORD1051,13/05/2024,Manchester Outlet,Smartphone,2.0,499.0,Cash,Sarah Ahmed
+ORD1052,01-13-2024,Leeds Store,Headphones,3.0,199.99,Cash,Mohamed Ali
+ORD1053,2024-03-22,Leeds Store,Headphones,2.0,499.0,Online,Emily Brown
+ORD1054,25/02/2024,Manchester Outlet,Laptop,2.0,499.0,Online,Emily Brown
+ORD1055,2024-03-18,Birmingham Hub,Microwave,,,Online,John Smith
+ORD1056,03-01-2023,Manchester Outlet,Game Console,3.0,99.99,Cash,Aisha Noor
+ORD1057,08-11-2023,London Central,Microwave,,,Cash,John Smith
+ORD1058,17/07/2023,Birmingham Hub,Laptop,,99.99,Cash,Aisha Noor
+ORD1059,18/12/2023,Birmingham Hub,Bluetooth Speaker,1.0,349.5,Cash,Emily Brown
+ORD1060,2023-12-06,London Central,Washing Machine,3.0,499.0,Online,Mohamed Ali
+ORD1061,12-23-2023,Liverpool Branch,Smartphone,2.0,499.0,Card,nan
+ORD1062,19/01/2024,Liverpool Branch,Game Console,3.0,499.0,Cash,John Smith
+ORD1063,06-05-2023,Manchester Outlet,Bluetooth Speaker,3.0,499.0,Card,Mohamed Ali
+ORD1064,12/12/2023,Liverpool Branch,Tablet,2.0,99.99,Online,Aisha Noor
+ORD1065,12-06-2023,London Central,Headphones,3.0,199.99,Card,Sarah Ahmed
+ORD1066,2023-01-13,Manchester Outlet,Tablet,1.0,499.0,Card,nan
+ORD1067,22/10/2023,London Central,Bluetooth Speaker,,499.0,Card,Sarah Ahmed
+ORD1068,2023-12-02,London Central,Bluetooth Speaker,2.0,199.99,Cash,Mohamed Ali
+ORD1069,26/01/2023,London Central,Tablet,2.0,499.0,Cash,Aisha Noor
+ORD1070,11-01-2023,Leeds Store,Game Console,,,Card,Sarah Ahmed
+ORD1071,16 Jan 2024,Leeds Store,Washing Machine,2.0,349.5,Cash,Mohamed Ali
+ORD1072,17/11/2023,Birmingham Hub,Tablet,1.0,349.5,Card,Emily Brown
+ORD1073,06-21-2023,Liverpool Branch,Smart TV,2.0,199.99,Card,Mohamed Ali
+ORD1074,22/12/2023,London Central,Headphones,1.0,499.0,Card,Emily Brown
+ORD1075,05 Oct 2023,Leeds Store,Laptop,2.0,499.0,Card,Aisha Noor
+ORD1076,2024-04-29,Liverpool Branch,Bluetooth Speaker,,99.99,Online,Emily Brown
+ORD1077,21 Jan 2024,Leeds Store,Camera,2.0,499.0,Card,Emily Brown
+ORD1078,12 Aug 2023,London Central,Bluetooth Speaker,3.0,499.0,Card,Mohamed Ali
+ORD1079,15/04/2024,Liverpool Branch,Camera,1.0,499.0,Cash,Aisha Noor
+ORD1080,2023-12-06,London Central,Bluetooth Speaker,2.0,499.0,Card,John Smith
+ORD1081,14 May 2023,Birmingham Hub,Headphones,,349.5,Online,Mohamed Ali
+ORD1082,23 May 2023,Birmingham Hub,Smart TV,,99.99,Cash,John Smith
+ORD1083,05-02-2024,Manchester Outlet,Smart TV,1.0,99.99,Card,Sarah Ahmed
+ORD1084,2024-03-05,Liverpool Branch,Smartphone,2.0,199.99,Card,nan
+ORD1085,28/02/2023,Leeds Store,Washing Machine,3.0,199.99,Cash,Aisha Noor
+ORD1086,2024-05-08,Manchester Outlet,Washing Machine,1.0,,Cash,Emily Brown
+ORD1087,22 Oct 2023,Leeds Store,Headphones,1.0,,Card,John Smith
+ORD1088,12-23-2023,London Central,Game Console,1.0,,Cash,Emily Brown
+ORD1089,30 Sep 2023,London Central,Microwave,1.0,,Online,John Smith
+ORD1090,10 Mar 2024,Leeds Store,Smart TV,,349.5,Card,nan
+ORD1091,20 Mar 2023,Manchester Outlet,Camera,3.0,,Cash,Mohamed Ali
+ORD1092,27 Aug 2023,London Central,Game Console,3.0,349.5,Card,John Smith
+ORD1093,23 May 2023,Manchester Outlet,Tablet,,349.5,Cash,Mohamed Ali
+ORD1094,03-11-2024,Manchester Outlet,Tablet,2.0,349.5,Online,Emily Brown
+ORD1095,05-24-2023,Liverpool Branch,Laptop,2.0,99.99,Card,nan
+ORD1096,28 Jul 2023,Liverpool Branch,Headphones,,499.0,Card,John Smith
+ORD1097,02-17-2023,Manchester Outlet,Bluetooth Speaker,2.0,349.5,Cash,Emily Brown
+ORD1098,08-31-2023,Leeds Store,Camera,3.0,349.5,Card,Emily Brown
+ORD1099,06-06-2023,Manchester Outlet,Smart TV,2.0,349.5,Cash,nan
+ORD1100,02/10/2023,Manchester Outlet,Headphones,,349.5,Cash,Aisha Noor
+ORD1101,11-02-2023,London Central,Headphones,3.0,199.99,Online,Sarah Ahmed
+ORD1102,2023-06-04,London Central,Camera,2.0,349.5,Cash,John Smith
+ORD1103,10-11-2023,London Central,Smartphone,,99.99,Cash,Aisha Noor
+ORD1104,26 May 2023,Leeds Store,Tablet,3.0,199.99,Cash,Emily Brown
+ORD1105,26 Apr 2024,London Central,Smart TV,,499.0,Cash,Aisha Noor
+ORD1106,2023-11-19,Manchester Outlet,Smartphone,3.0,99.99,Card,John Smith
+ORD1107,13 Oct 2023,Liverpool Branch,Game Console,2.0,,Card,Mohamed Ali
+ORD1108,10 Apr 2024,Birmingham Hub,Game Console,,349.5,Cash,Aisha Noor
+ORD1109,2023-01-31,Manchester Outlet,Headphones,3.0,99.99,Card,Sarah Ahmed
+ORD1110,2023-03-30,Manchester Outlet,Laptop,,499.0,Cash,Mohamed Ali
+ORD1111,2023-05-30,Manchester Outlet,Washing Machine,3.0,499.0,Cash,nan
+ORD1112,04-30-2023,London Central,Game Console,2.0,499.0,Cash,Aisha Noor
+ORD1113,26/04/2023,Birmingham Hub,Smartphone,1.0,99.99,Card,Emily Brown
+ORD1114,11-01-2023,Leeds Store,Smart TV,,349.5,Card,Emily Brown
+ORD1115,14 Sep 2023,Leeds Store,Smart TV,1.0,499.0,Online,Aisha Noor
+ORD1116,2023-05-09,London Central,Headphones,1.0,349.5,Cash,John Smith
+ORD1117,26/01/2024,Leeds Store,Camera,,349.5,Card,Aisha Noor
+ORD1118,12 Aug 2023,London Central,Tablet,3.0,499.0,Online,Emily Brown
+ORD1119,2023-12-10,Manchester Outlet,Microwave,,499.0,Online,nan
+ORD1120,28 Apr 2024,Liverpool Branch,Laptop,,99.99,Online,Emily Brown
+ORD1121,2023-06-15,Leeds Store,Camera,1.0,,Card,Mohamed Ali
+ORD1122,28/01/2023,Liverpool Branch,Microwave,,499.0,Cash,Sarah Ahmed
+ORD1123,17/05/2023,Birmingham Hub,Tablet,,99.99,Cash,nan
+ORD1124,08/11/2023,London Central,Smartphone,3.0,,Cash,Aisha Noor
+ORD1125,2023-07-28,Manchester Outlet,Smart TV,,99.99,Card,Mohamed Ali
+ORD1126,04-22-2024,Liverpool Branch,Washing Machine,,499.0,Card,Sarah Ahmed
+ORD1127,22/08/2023,Leeds Store,Headphones,2.0,99.99,Online,Mohamed Ali
+ORD1128,06-24-2023,London Central,Washing Machine,3.0,,Cash,nan
+ORD1129,08/09/2023,Leeds Store,Camera,,349.5,Online,Aisha Noor
+ORD1130,26 Jan 2024,Leeds Store,Microwave,2.0,199.99,Cash,Mohamed Ali
+ORD1131,30 Apr 2023,London Central,Microwave,,499.0,Card,nan
+ORD1132,10/02/2024,Leeds Store,Laptop,2.0,,Cash,Emily Brown
+ORD1133,2024-03-21,Leeds Store,Smart TV,,99.99,Card,Mohamed Ali
+ORD1134,21/03/2024,London Central,Tablet,3.0,349.5,Cash,nan
+ORD1135,2023-07-23,Birmingham Hub,Camera,,349.5,Card,Aisha Noor
+ORD1136,2023-01-19,Manchester Outlet,Washing Machine,2.0,99.99,Card,John Smith
+ORD1137,2024-01-25,Leeds Store,Smartphone,3.0,99.99,Cash,Emily Brown
+ORD1138,2024-02-12,Birmingham Hub,Microwave,3.0,499.0,Card,Sarah Ahmed
+ORD1139,29 Sep 2023,Liverpool Branch,Smartphone,2.0,199.99,Cash,Aisha Noor
+ORD1140,21 Mar 2024,Liverpool Branch,Headphones,,,Card,Sarah Ahmed
+ORD1141,08-25-2023,Leeds Store,Washing Machine,1.0,499.0,Online,nan
+ORD1142,07/10/2023,London Central,Tablet,3.0,,Online,nan
+ORD1143,07 May 2024,London Central,Washing Machine,,349.5,Card,Mohamed Ali
+ORD1144,12 Mar 2024,London Central,Headphones,,,Online,Aisha Noor
+ORD1145,06-01-2023,London Central,Bluetooth Speaker,3.0,99.99,Cash,nan
+ORD1146,2024-02-03,Liverpool Branch,Tablet,3.0,199.99,Cash,Emily Brown
+ORD1147,23/04/2023,Liverpool Branch,Washing Machine,2.0,99.99,Cash,Emily Brown
+ORD1148,08 Feb 2024,London Central,Game Console,3.0,199.99,Cash,Emily Brown
+ORD1149,17 Jun 2023,Manchester Outlet,Headphones,2.0,,Online,Aisha Noor
+ORD1150,09-14-2023,Manchester Outlet,Washing Machine,,349.5,Online,John Smith
+ORD1151,2023-08-28,Manchester Outlet,Headphones,,,Online,John Smith
+ORD1152,09 Feb 2024,London Central,Washing Machine,1.0,499.0,Online,nan
+ORD1153,01-19-2024,Liverpool Branch,Bluetooth Speaker,3.0,99.99,Card,Mohamed Ali
+ORD1154,01-13-2023,Liverpool Branch,Headphones,1.0,499.0,Online,nan
+ORD1155,2023-07-29,Manchester Outlet,Laptop,1.0,349.5,Card,John Smith
+ORD1156,19/02/2023,Liverpool Branch,Smartphone,,499.0,Online,nan
+ORD1157,01 May 2024,Liverpool Branch,Smartphone,,99.99,Card,Aisha Noor
+ORD1158,07-28-2023,London Central,Microwave,2.0,499.0,Card,Sarah Ahmed
+ORD1159,03-13-2024,London Central,Microwave,3.0,99.99,Card,Emily Brown
+ORD1160,2023-04-08,Leeds Store,Smart TV,2.0,,Cash,John Smith
+ORD1161,02-07-2024,Manchester Outlet,Smartphone,2.0,99.99,Cash,Sarah Ahmed
+ORD1162,28/10/2023,Manchester Outlet,Microwave,2.0,,Cash,Emily Brown
+ORD1163,15/03/2024,Manchester Outlet,Camera,3.0,199.99,Cash,nan
+ORD1164,2024-03-19,Manchester Outlet,Laptop,3.0,199.99,Cash,Emily Brown
+ORD1165,09/01/2023,Birmingham Hub,Laptop,2.0,499.0,Cash,John Smith
+ORD1166,2024-01-17,Leeds Store,Tablet,3.0,,Cash,John Smith
+ORD1167,20/08/2023,Liverpool Branch,Laptop,3.0,499.0,Cash,John Smith
+ORD1168,03 Sep 2023,Leeds Store,Smart TV,,499.0,Cash,John Smith
+ORD1169,14/06/2023,London Central,Smartphone,3.0,,Cash,Aisha Noor
+ORD1170,12-31-2023,Leeds Store,Game Console,3.0,499.0,Cash,Aisha Noor
+ORD1171,2023-08-09,London Central,Smart TV,2.0,499.0,Card,Sarah Ahmed
+ORD1172,07-31-2023,Leeds Store,Bluetooth Speaker,,99.99,Online,Mohamed Ali
+ORD1173,06-10-2023,Birmingham Hub,Smartphone,,99.99,Cash,John Smith
+ORD1174,17 Feb 2023,London Central,Microwave,2.0,,Cash,Aisha Noor
+ORD1175,05-04-2024,London Central,Smart TV,,349.5,Card,nan
+ORD1176,01-27-2023,Liverpool Branch,Washing Machine,3.0,99.99,Cash,Aisha Noor
+ORD1177,19/04/2023,London Central,Tablet,2.0,99.99,Online,Aisha Noor
+ORD1178,2023-07-08,Birmingham Hub,Game Console,2.0,499.0,Cash,Aisha Noor
+ORD1179,2023-11-11,Liverpool Branch,Washing Machine,1.0,199.99,Online,nan
+ORD1180,01-26-2024,Birmingham Hub,Microwave,1.0,199.99,Card,Aisha Noor
+ORD1181,03 Dec 2023,London Central,Smartphone,1.0,99.99,Cash,Sarah Ahmed
+ORD1182,12 Jul 2023,Leeds Store,Microwave,2.0,349.5,Online,nan
+ORD1183,2023-06-16,London Central,Smartphone,2.0,,Cash,nan
+ORD1184,02-11-2023,Leeds Store,Bluetooth Speaker,,,Card,Mohamed Ali
+ORD1185,20/05/2023,Liverpool Branch,Smart TV,3.0,499.0,Cash,Emily Brown
+ORD1186,14 Dec 2023,Liverpool Branch,Washing Machine,1.0,199.99,Card,Aisha Noor
+ORD1187,2023-01-29,Manchester Outlet,Washing Machine,2.0,199.99,Online,Emily Brown
+ORD1188,2023-06-17,London Central,Tablet,,199.99,Card,Mohamed Ali
+ORD1189,30/09/2023,Liverpool Branch,Camera,3.0,99.99,Card,nan
+ORD1190,22 Jan 2023,London Central,Tablet,1.0,349.5,Cash,Mohamed Ali
+ORD1191,21 Oct 2023,London Central,Bluetooth Speaker,3.0,99.99,Card,John Smith
+ORD1192,05-09-2024,Manchester Outlet,Game Console,,349.5,Cash,Mohamed Ali
+ORD1193,2024-03-08,Manchester Outlet,Bluetooth Speaker,,,Cash,Mohamed Ali
+ORD1194,03-21-2024,London Central,Microwave,2.0,349.5,Card,John Smith
+ORD1195,2023-09-19,Liverpool Branch,Camera,2.0,349.5,Online,nan
+ORD1196,05/05/2024,Manchester Outlet,Smart TV,2.0,349.5,Card,Sarah Ahmed
+ORD1197,05/11/2023,London Central,Smart TV,2.0,499.0,Card,Aisha Noor
+ORD1198,25 Jan 2024,London Central,Game Console,3.0,349.5,Card,Mohamed Ali
+ORD1199,04 Feb 2023,Leeds Store,Washing Machine,3.0,,Cash,Emily Brown
+ORD1200,2023-09-17,Birmingham Hub,Tablet,,99.99,Cash,Emily Brown
+ORD1201,03-01-2024,London Central,Smart TV,,499.0,Cash,Aisha Noor
+ORD1202,2024-05-03,Leeds Store,Game Console,2.0,349.5,Cash,Mohamed Ali
+ORD1203,14/09/2023,London Central,Tablet,1.0,349.5,Cash,Aisha Noor
+ORD1204,27/11/2023,London Central,Headphones,,499.0,Cash,Aisha Noor
+ORD1205,09/11/2023,Birmingham Hub,Microwave,3.0,499.0,Card,Emily Brown
+ORD1206,2023-12-14,London Central,Microwave,1.0,349.5,Cash,Aisha Noor
+ORD1207,14 Dec 2023,Birmingham Hub,Washing Machine,2.0,349.5,Cash,Aisha Noor
+ORD1208,06/12/2023,Birmingham Hub,Washing Machine,,199.99,Cash,nan
+ORD1209,2024-04-25,Birmingham Hub,Camera,,349.5,Card,nan
+ORD1210,2023-12-26,London Central,Bluetooth Speaker,3.0,99.99,Online,Emily Brown
+ORD1211,03/04/2023,Birmingham Hub,Tablet,2.0,199.99,Card,Sarah Ahmed
+ORD1212,02-09-2023,London Central,Camera,1.0,349.5,Cash,Sarah Ahmed
+ORD1213,02 Nov 2023,Manchester Outlet,Smartphone,2.0,,Card,nan
+ORD1214,2023-08-13,Leeds Store,Microwave,2.0,499.0,Cash,Emily Brown
+ORD1215,21 Jan 2024,Manchester Outlet,Camera,2.0,349.5,Card,Sarah Ahmed
+ORD1216,08 Jul 2023,Leeds Store,Washing Machine,,,Cash,Mohamed Ali
+ORD1217,09/05/2024,Manchester Outlet,Game Console,2.0,349.5,Cash,nan
+ORD1218,09-04-2023,Liverpool Branch,Smart TV,1.0,349.5,Cash,Sarah Ahmed
+ORD1219,20 May 2023,Liverpool Branch,Smartphone,,99.99,Card,Mohamed Ali
+ORD1220,03-28-2024,London Central,Bluetooth Speaker,1.0,499.0,Cash,Emily Brown
+ORD1221,01 May 2023,London Central,Microwave,2.0,99.99,Online,John Smith
+ORD1222,03-05-2024,Manchester Outlet,Smartphone,1.0,349.5,Card,nan
+ORD1223,01/03/2024,London Central,Tablet,,,Cash,John Smith
+ORD1224,01-10-2023,Manchester Outlet,Smartphone,,99.99,Online,Sarah Ahmed
+ORD1225,2023-06-04,London Central,Headphones,,,Card,John Smith
+ORD1226,26 Feb 2023,Liverpool Branch,Camera,1.0,,Cash,Sarah Ahmed
+ORD1227,03/01/2024,Birmingham Hub,Bluetooth Speaker,1.0,,Online,Sarah Ahmed
+ORD1228,20 Oct 2023,Manchester Outlet,Smart TV,3.0,99.99,Cash,Aisha Noor
+ORD1229,2023-09-17,Leeds Store,Tablet,1.0,499.0,Online,Emily Brown
+ORD1230,2024-01-18,Birmingham Hub,Smart TV,3.0,199.99,Cash,Aisha Noor
+ORD1231,01-12-2024,Manchester Outlet,Laptop,3.0,,Online,nan
+ORD1232,31 Mar 2023,London Central,Tablet,2.0,199.99,Cash,nan
+ORD1233,02 Feb 2024,London Central,Washing Machine,2.0,99.99,Card,John Smith
+ORD1234,06-11-2023,Liverpool Branch,Bluetooth Speaker,,349.5,Cash,nan
+ORD1235,04-08-2023,Birmingham Hub,Laptop,3.0,349.5,Cash,Emily Brown
+ORD1236,12 Aug 2023,London Central,Tablet,,349.5,Card,Mohamed Ali
+ORD1237,21 Dec 2023,Birmingham Hub,Camera,3.0,99.99,Card,John Smith
+ORD1238,09/08/2023,Liverpool Branch,Washing Machine,3.0,99.99,Cash,Emily Brown
+ORD1239,12-05-2023,Birmingham Hub,Tablet,,199.99,Card,Emily Brown
+ORD1240,2023-08-17,London Central,Microwave,,349.5,Cash,John Smith
+ORD1241,10 Dec 2023,Birmingham Hub,Camera,2.0,99.99,Card,Aisha Noor
+ORD1242,14 Dec 2023,London Central,Smartphone,1.0,199.99,Online,Emily Brown
+ORD1243,2023-07-16,Liverpool Branch,Smartphone,,349.5,Online,Mohamed Ali
+ORD1244,2024-01-26,Liverpool Branch,Smartphone,3.0,499.0,Online,nan
+ORD1245,23/05/2023,London Central,Laptop,2.0,499.0,Cash,Mohamed Ali
+ORD1246,2024-04-12,Birmingham Hub,Washing Machine,,199.99,Cash,Emily Brown
+ORD1247,22 Dec 2023,Manchester Outlet,Smart TV,2.0,99.99,Card,Sarah Ahmed
+ORD1248,05 Apr 2024,London Central,Microwave,3.0,99.99,Cash,Aisha Noor
+ORD1249,05-29-2023,Manchester Outlet,Smartphone,3.0,,Card,John Smith
+ORD1250,13/04/2023,Manchester Outlet,Tablet,1.0,349.5,Cash,Aisha Noor
+ORD1251,08 Jul 2023,Liverpool Branch,Smartphone,1.0,99.99,Online,Mohamed Ali
+ORD1252,03 Jan 2024,Liverpool Branch,Bluetooth Speaker,,,Cash,Sarah Ahmed
+ORD1253,05-12-2024,London Central,Smart TV,,499.0,Cash,Emily Brown
+ORD1254,07/03/2023,Manchester Outlet,Bluetooth Speaker,1.0,99.99,Cash,Sarah Ahmed
+ORD1255,05/06/2023,Manchester Outlet,Microwave,2.0,349.5,Cash,Emily Brown
+ORD1256,2024-03-09,Birmingham Hub,Headphones,3.0,199.99,Online,Aisha Noor
+ORD1257,2023-10-01,Liverpool Branch,Smartphone,2.0,199.99,Cash,nan
+ORD1258,04-06-2024,Liverpool Branch,Laptop,1.0,99.99,Cash,nan
+ORD1259,01-30-2024,London Central,Headphones,,,Cash,Mohamed Ali
+ORD1260,03-31-2024,London Central,Washing Machine,,199.99,Card,Emily Brown
+ORD1261,2023-08-21,London Central,Laptop,2.0,499.0,Card,Mohamed Ali
+ORD1262,26/08/2023,Birmingham Hub,Game Console,2.0,349.5,Online,nan
+ORD1263,03-16-2024,Leeds Store,Smartphone,3.0,,Cash,John Smith
+ORD1264,13/06/2023,Leeds Store,Smart TV,3.0,499.0,Card,Sarah Ahmed
+ORD1265,2023-02-19,Birmingham Hub,Bluetooth Speaker,,199.99,Card,Emily Brown
+ORD1266,04-23-2024,Manchester Outlet,Smartphone,,,Card,Mohamed Ali
+ORD1267,03-26-2024,Leeds Store,Laptop,1.0,499.0,Cash,Mohamed Ali
+ORD1268,09/05/2024,Manchester Outlet,Game Console,3.0,99.99,Cash,Emily Brown
+ORD1269,11 Sep 2023,Birmingham Hub,Camera,1.0,99.99,Card,Sarah Ahmed
+ORD1270,03-27-2024,London Central,Microwave,,349.5,Cash,Mohamed Ali
+ORD1271,27/01/2023,Birmingham Hub,Camera,3.0,99.99,Card,Aisha Noor
+ORD1272,08-19-2023,Liverpool Branch,Game Console,1.0,199.99,Cash,Mohamed Ali
+ORD1273,07-11-2023,Liverpool Branch,Microwave,2.0,199.99,Cash,Aisha Noor
+ORD1274,2023-07-25,London Central,Laptop,2.0,349.5,Card,Aisha Noor
+ORD1275,22/08/2023,Liverpool Branch,Camera,2.0,349.5,Cash,Emily Brown
+ORD1276,25 Mar 2023,Liverpool Branch,Washing Machine,3.0,,Cash,Aisha Noor
+ORD1277,09-08-2023,Leeds Store,Laptop,3.0,349.5,Cash,Mohamed Ali
+ORD1278,10-26-2023,London Central,Laptop,,349.5,Cash,Aisha Noor
+ORD1279,2023-04-27,Liverpool Branch,Tablet,2.0,,Cash,Mohamed Ali
+ORD1280,17/03/2023,London Central,Game Console,1.0,199.99,Cash,Mohamed Ali
+ORD1281,10 Jun 2023,Manchester Outlet,Bluetooth Speaker,2.0,499.0,Cash,Aisha Noor
+ORD1282,16 Apr 2024,London Central,Laptop,2.0,,Card,Aisha Noor
+ORD1283,16 Jun 2023,Liverpool Branch,Bluetooth Speaker,3.0,199.99,Card,Aisha Noor
+ORD1284,06-25-2023,London Central,Washing Machine,,199.99,Card,Emily Brown
+ORD1285,10-13-2023,Manchester Outlet,Washing Machine,3.0,199.99,Card,Emily Brown
+ORD1286,09-03-2023,Liverpool Branch,Washing Machine,3.0,99.99,Cash,nan
+ORD1287,06 Oct 2023,Leeds Store,Microwave,2.0,349.5,Cash,Emily Brown
+ORD1288,2024-05-04,Birmingham Hub,Tablet,3.0,499.0,Card,Sarah Ahmed
+ORD1289,02-28-2024,Liverpool Branch,Washing Machine,2.0,99.99,Cash,nan
+ORD1290,28/10/2023,Manchester Outlet,Laptop,2.0,199.99,Cash,John Smith
+ORD1291,07-31-2023,London Central,Tablet,1.0,199.99,Cash,Aisha Noor
+ORD1292,15/05/2024,Leeds Store,Tablet,,199.99,Online,Emily Brown
+ORD1293,2023-05-27,London Central,Game Console,2.0,,Cash,Sarah Ahmed
+ORD1294,02/08/2023,London Central,Bluetooth Speaker,,199.99,Online,John Smith
+ORD1295,01-05-2023,Liverpool Branch,Game Console,1.0,349.5,Online,Mohamed Ali
+ORD1296,25 Nov 2023,Manchester Outlet,Camera,,349.5,Card,John Smith
+ORD1297,19/06/2023,London Central,Tablet,3.0,199.99,Cash,nan
+ORD1298,06-22-2023,Liverpool Branch,Headphones,2.0,,Card,Mohamed Ali
+ORD1299,09-21-2023,London Central,Bluetooth Speaker,1.0,199.99,Card,Mohamed Ali
+ORD1300,15/06/2023,London Central,Washing Machine,,199.99,Card,Emily Brown
+ORD1301,05-03-2024,Birmingham Hub,Game Console,1.0,349.5,Online,nan
+ORD1302,2023-05-01,London Central,Smart TV,,349.5,Card,Mohamed Ali
+ORD1303,12-18-2023,London Central,Smart TV,3.0,349.5,Cash,Sarah Ahmed
+ORD1304,23/04/2023,Leeds Store,Smartphone,,,Online,Mohamed Ali
+ORD1305,26 Dec 2023,Liverpool Branch,Headphones,2.0,,Cash,Aisha Noor
+ORD1306,08-17-2023,London Central,Game Console,1.0,99.99,Cash,Aisha Noor
+ORD1307,14/04/2023,Manchester Outlet,Microwave,,99.99,Card,nan
+ORD1308,26 Oct 2023,London Central,Camera,,99.99,Card,Sarah Ahmed
+ORD1309,20 Sep 2023,Leeds Store,Game Console,1.0,,Card,nan
+ORD1310,02-18-2024,London Central,Laptop,,349.5,Cash,nan
+ORD1311,2023-04-22,London Central,Bluetooth Speaker,3.0,99.99,Cash,John Smith
+ORD1312,2024-04-23,Leeds Store,Laptop,3.0,499.0,Card,Sarah Ahmed
+ORD1313,28 Jan 2024,Birmingham Hub,Bluetooth Speaker,,499.0,Card,John Smith
+ORD1314,16/12/2023,London Central,Microwave,1.0,199.99,Cash,Mohamed Ali
+ORD1315,28/09/2023,London Central,Headphones,1.0,99.99,Online,Mohamed Ali
+ORD1316,11 Dec 2023,Liverpool Branch,Bluetooth Speaker,2.0,199.99,Card,Emily Brown
+ORD1317,03-21-2023,Manchester Outlet,Smart TV,1.0,499.0,Cash,John Smith
+ORD1318,04/05/2023,London Central,Smart TV,1.0,499.0,Cash,nan
+ORD1319,2023-12-27,Manchester Outlet,Laptop,,499.0,Card,Aisha Noor
+ORD1320,2023-04-22,Manchester Outlet,Camera,3.0,199.99,Cash,Emily Brown
+ORD1321,10-23-2023,Manchester Outlet,Washing Machine,2.0,,Card,Mohamed Ali
+ORD1322,06-03-2023,London Central,Camera,2.0,499.0,Cash,Mohamed Ali
+ORD1323,01-25-2023,London Central,Bluetooth Speaker,3.0,499.0,Card,Sarah Ahmed
+ORD1324,03 Jun 2023,Manchester Outlet,Camera,,199.99,Card,Emily Brown
+ORD1325,15/03/2024,Leeds Store,Laptop,,499.0,Cash,Aisha Noor
+ORD1326,10 Mar 2023,Manchester Outlet,Washing Machine,2.0,349.5,Cash,Mohamed Ali
+ORD1327,03-09-2024,London Central,Camera,2.0,99.99,Online,Mohamed Ali
+ORD1328,2023-12-11,London Central,Headphones,2.0,499.0,Card,Emily Brown
+ORD1329,2023-06-05,Manchester Outlet,Headphones,1.0,499.0,Card,nan
+ORD1330,06/11/2023,Leeds Store,Headphones,3.0,349.5,Card,Mohamed Ali
+ORD1331,10-01-2023,Birmingham Hub,Washing Machine,3.0,,Card,Mohamed Ali
+ORD1332,20 Feb 2023,Birmingham Hub,Headphones,3.0,349.5,Card,John Smith
+ORD1333,16/10/2023,London Central,Smartphone,1.0,349.5,Cash,Aisha Noor
+ORD1334,24 Oct 2023,Birmingham Hub,Smartphone,2.0,349.5,Card,Mohamed Ali
+ORD1335,19/10/2023,Leeds Store,Camera,3.0,349.5,Card,nan
+ORD1336,25 Nov 2023,Leeds Store,Smartphone,3.0,199.99,Card,nan
+ORD1337,07 Oct 2023,Manchester Outlet,Camera,1.0,,Cash,John Smith
+ORD1338,2024-04-28,London Central,Bluetooth Speaker,2.0,199.99,Cash,nan
+ORD1339,2023-03-19,Manchester Outlet,Camera,,349.5,Cash,Aisha Noor
+ORD1340,23 Nov 2023,London Central,Tablet,1.0,99.99,Cash,Aisha Noor
+ORD1341,2023-07-30,London Central,Camera,3.0,,Online,John Smith
+ORD1342,15 Sep 2023,Manchester Outlet,Smart TV,1.0,,Card,Sarah Ahmed
+ORD1343,04-09-2023,Birmingham Hub,Washing Machine,,99.99,Online,Mohamed Ali
+ORD1344,24/08/2023,London Central,Headphones,3.0,99.99,Cash,John Smith
+ORD1345,27 Jul 2023,Leeds Store,Camera,,99.99,Cash,nan
+ORD1346,2023-03-29,Leeds Store,Bluetooth Speaker,3.0,,Cash,Aisha Noor
+ORD1347,2024-04-15,Manchester Outlet,Headphones,,349.5,Cash,John Smith
+ORD1348,12-17-2023,Liverpool Branch,Game Console,1.0,199.99,Online,John Smith
+ORD1349,07/05/2024,Liverpool Branch,Smartphone,,99.99,Online,Sarah Ahmed
+ORD1350,16/10/2023,Liverpool Branch,Bluetooth Speaker,3.0,499.0,Card,nan
+ORD1351,2024-01-06,Liverpool Branch,Microwave,1.0,99.99,Card,Sarah Ahmed
+ORD1352,2024-03-05,Birmingham Hub,Game Console,,349.5,Cash,nan
+ORD1353,20 May 2023,Leeds Store,Headphones,3.0,,Card,Mohamed Ali
+ORD1354,06 Apr 2023,London Central,Game Console,3.0,199.99,Cash,John Smith
+ORD1355,18/05/2023,Leeds Store,Smartphone,,349.5,Online,John Smith
+ORD1356,2023-02-16,Birmingham Hub,Tablet,3.0,349.5,Cash,Sarah Ahmed
+ORD1357,14/02/2023,Leeds Store,Tablet,,99.99,Cash,John Smith
+ORD1358,2023-07-01,Liverpool Branch,Game Console,3.0,499.0,Cash,Emily Brown
+ORD1359,31 Jul 2023,London Central,Camera,2.0,,Cash,Sarah Ahmed
+ORD1360,17 Dec 2023,Manchester Outlet,Smartphone,3.0,349.5,Online,Mohamed Ali
+ORD1361,2023-03-16,Manchester Outlet,Bluetooth Speaker,3.0,499.0,Online,Mohamed Ali
+ORD1362,2024-02-05,Birmingham Hub,Washing Machine,2.0,499.0,Cash,Aisha Noor
+ORD1363,11 Apr 2023,London Central,Smartphone,3.0,99.99,Card,Emily Brown
+ORD1364,06 Mar 2024,Birmingham Hub,Tablet,3.0,499.0,Cash,Sarah Ahmed
+ORD1365,06-03-2023,Liverpool Branch,Headphones,,349.5,Card,Mohamed Ali
+ORD1366,05-10-2024,Birmingham Hub,Tablet,2.0,349.5,Card,Emily Brown
+ORD1367,23 Feb 2024,Birmingham Hub,Smart TV,2.0,,Cash,Sarah Ahmed
+ORD1368,2023-12-16,London Central,Tablet,2.0,499.0,Online,nan
+ORD1369,05 Feb 2023,London Central,Tablet,2.0,349.5,Card,Emily Brown
+ORD1370,04/12/2023,London Central,Bluetooth Speaker,,99.99,Card,Aisha Noor
+ORD1371,03 Sep 2023,Liverpool Branch,Camera,,,Cash,Emily Brown
+ORD1372,2023-12-26,London Central,Headphones,3.0,199.99,Cash,John Smith
+ORD1373,16 Oct 2023,Birmingham Hub,Bluetooth Speaker,1.0,99.99,Cash,Emily Brown
+ORD1374,24/04/2023,Leeds Store,Microwave,,499.0,Cash,nan
+ORD1375,14/09/2023,Birmingham Hub,Laptop,,99.99,Online,Mohamed Ali
+ORD1376,2024-04-16,London Central,Smartphone,3.0,349.5,Online,Mohamed Ali
+ORD1377,06/02/2024,Liverpool Branch,Tablet,3.0,499.0,Cash,Mohamed Ali
+ORD1378,05 Jan 2024,Birmingham Hub,Smart TV,3.0,99.99,Cash,John Smith
+ORD1379,03-10-2024,London Central,Smart TV,2.0,199.99,Cash,Sarah Ahmed
+ORD1380,10/10/2023,Birmingham Hub,Camera,,499.0,Card,Mohamed Ali
+ORD1381,19/11/2023,Manchester Outlet,Bluetooth Speaker,,99.99,Cash,Sarah Ahmed
+ORD1382,19 Aug 2023,Leeds Store,Laptop,2.0,199.99,Online,nan
+ORD1383,2024-02-19,Liverpool Branch,Smart TV,2.0,349.5,Online,Sarah Ahmed
+ORD1384,2023-08-23,Birmingham Hub,Tablet,3.0,,Card,Aisha Noor
+ORD1385,2023-07-20,Birmingham Hub,Microwave,,,Card,nan
+ORD1386,12-28-2023,Liverpool Branch,Game Console,1.0,199.99,Online,John Smith
+ORD1387,05-03-2023,London Central,Smartphone,3.0,199.99,Cash,Mohamed Ali
+ORD1388,03/08/2023,Liverpool Branch,Bluetooth Speaker,,199.99,Card,nan
+ORD1389,03/10/2023,Liverpool Branch,Smartphone,,349.5,Card,Sarah Ahmed
+ORD1390,11 Jun 2023,Liverpool Branch,Laptop,3.0,99.99,Card,Sarah Ahmed
+ORD1391,10 Apr 2023,Liverpool Branch,Camera,,499.0,Card,Mohamed Ali
+ORD1392,30 Dec 2023,Leeds Store,Smartphone,1.0,,Cash,Sarah Ahmed
+ORD1393,2023-05-30,Birmingham Hub,Headphones,3.0,199.99,Card,Aisha Noor
+ORD1394,16 Jan 2024,Liverpool Branch,Camera,1.0,,Cash,Emily Brown
+ORD1395,02-01-2024,Liverpool Branch,Laptop,,,Card,Mohamed Ali
+ORD1396,22/02/2023,Birmingham Hub,Laptop,,349.5,Online,John Smith
+ORD1397,2023-08-13,Manchester Outlet,Headphones,3.0,,Card,Sarah Ahmed
+ORD1398,12/11/2023,Manchester Outlet,Headphones,1.0,,Online,Aisha Noor
+ORD1399,24/05/2023,Birmingham Hub,Washing Machine,3.0,,Online,Aisha Noor
+ORD1398,12/11/2023,Manchester Outlet,Headphones,1.0,,Online,Aisha Noor
+ORD1125,2023-07-28,Manchester Outlet,Smart TV,,99.99,Card,Mohamed Ali
+ORD1328,2023-12-11,London Central,Headphones,2.0,499.0,Card,Emily Brown
+ORD1339,2023-03-19,Manchester Outlet,Camera,,349.5,Cash,Aisha Noor
+ORD1172,07-31-2023,Leeds Store,Bluetooth Speaker,,99.99,Online,Mohamed Ali
+ORD1342,15 Sep 2023,Manchester Outlet,Smart TV,1.0,,Card,Sarah Ahmed
+ORD1197,05/11/2023,London Central,Smart TV,2.0,499.0,Card,Aisha Noor
+ORD1291,07-31-2023,London Central,Tablet,1.0,199.99,Cash,Aisha Noor
+ORD1029,2024-03-18,London Central,Smart TV,1.0,499.0,Online,John Smith
+ORD1284,06-25-2023,London Central,Washing Machine,,199.99,Card,Emily Brown
+ORD1174,17 Feb 2023,London Central,Microwave,2.0,,Cash,Aisha Noor
+ORD1372,2023-12-26,London Central,Headphones,3.0,199.99,Cash,John Smith
+ORD1188,2023-06-17,London Central,Tablet,,199.99,Card,Mohamed Ali
+ORD1324,03 Jun 2023,Manchester Outlet,Camera,,199.99,Card,Emily Brown
+ORD1321,10-23-2023,Manchester Outlet,Washing Machine,2.0,,Card,Mohamed Ali
